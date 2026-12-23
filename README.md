@@ -1,55 +1,57 @@
-[![Video Thumbnail](https://img.youtube.com/vi/rir9B0ZShug/maxresdefault.jpg)](https://youtu.be/rir9B0ZShug)
+# Django AI Agent Application
 
-# Build an AI Agent with Django, LangGraph, and Permit
+An AI-powered multi-agent application built with Python, Django, LangChain, and LangGraph. The application explores intelligent agent orchestration, database interaction, external API integration, and role-based access control.
 
+## Project Overview
 
-[Watch now on YouTube](https://youtu.be/rir9B0ZShug)
+This project demonstrates how AI agents can interact with application data and external services through structured tools and workflows.
 
-Django has the data. LangGraph coordinates the Ai Agents. Permit gives us the guardrails to ensure data is safe.
+Django handles application data and database operations, while LangGraph coordinates specialised AI agents to process natural-language queries and manage agent workflows.
 
-In this course, I'll take you step-by-step so you can build Ai Agents with Django, LangGraph, and Permit so you can:
+## Technology Stack
 
-✅ Save user-data with minimal overhead
+- **Backend:** Python, Django
+- **AI Frameworks:** LangChain, LangGraph
+- **Database:** Django ORM
+- **Access Control:** Permit.io (RBAC)
+- **Development Tools:** Jupyter Notebook, Git, GitHub
 
-✅ Talk to the data you or your users care about
+## Key Capabilities
 
-✅ Integrate third-party rest API services
+- Multi-agent orchestration using LangGraph.
+- Supervisor agent for coordinating specialised agents.
+- Natural-language interaction with application data.
+- LangChain tools for executing Python functions.
+- Django ORM integration for database queries.
+- External REST API integration.
+- Role-based access control using Permit.io.
+- Structured responses using JSON.
+- Agent access restrictions and security guardrails.
 
-✅ Turn any Python functions into tools an Ai Agent can run with queries like 'what are my recent documents?' or 'What new movies are out?'
+## Project Architecture
 
-✅ Chat with Django User data through standard Django queries and without the need for vector embeddings (although you *can* use them)
+**Django:** Manages application data, models, users, and database operations.
 
-✅ Easily switch LLMs to upgrade the effectiveness of your agents
+**LangChain:** Converts Python functions into tools that AI agents can use.
 
-✅ Leverage RBAC (role-based access control) within any Django or Python project
+**LangGraph:** Coordinates agent workflows and supervisor-based execution.
 
-✅ Create a Super(visor) Agent that controls other agents
+**Permit.io:** Provides role-based access control and permission management.
 
-✅ Lock down access to what a User can or cannot do
+## Getting Started
 
-✅ Add guardrails to ensure an Agent can't do anything it shouldn't (e.g. create, update, read, search, list, share, or delete any data)
+1. Clone this repository.
+2. Create and activate a Python virtual environment.
+3. Install the dependencies using `requirements.txt`.
+4. Configure the required environment variables and API credentials.
+5. Run the Django application using its configured entry point.
 
-✅ and more.
+Refer to the project configuration and documentation for the exact setup requirements.
 
-Topics covered:
+## Learning and Development
 
-➕ Integrating Django with LangGraph for building Ai Agents (it's crazy easy)
+This repository is based on an educational implementation by Coding for Entrepreneurs. Further development, customisations, and independently implemented features should be documented here as they are completed.
 
-➕ Django ORM fundamentals
+## Repository
 
-➕ Django Model design basics with database syncing (migrations)
-
-➕ Django Users & Permission Fundamentals
-
-➕ Creating LangChain tools for LangGraph agents
-
-➕ LangGraph Supervisor Agents
-
-➕ Permit.io RBAC for powerful and granular control over user and Ai Agent access
-
-➕ Multi-agent integration
-
-➕ Django + Jupyter integration for rapid prototyping
-
-➕ LangGraph-based lookups to your Django database
-
+GitHub: https://github.com/devDevashish32/django-ai-agenttttt
